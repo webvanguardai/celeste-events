@@ -1,0 +1,17 @@
+# Céleste Events — Luxury Event Design Studio
+
+## About
+Céleste Events is Dubai's premier luxury event design studio, founded in 2014. Specializing in bespoke weddings, corporate galas, brand launches, and private celebrations.
+
+## Services
+- Luxury Weddings
+- Corporate Galas & Annual Dinners
+- Brand Launches & Product Reveals
+- Private Celebrations & Milestones
+- Full-service event design and production
+
+## Contact
+- Studio: Building 8, Dubai Design District (d3)
+- Phone: +971 4 000 0008
+- Email: hello@celesteevents.ae
+- Website: https://celeste-events.vercel.app
