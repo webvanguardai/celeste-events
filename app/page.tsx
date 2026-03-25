@@ -28,26 +28,26 @@ const jsonLd = {
 
 const services = [
   {
-    title: 'Luxury Weddings',
-    desc: 'From intimate ceremonies to grand celebrations. Every detail curated — floral architecture, bespoke lighting, tablescaping, and seamless coordination for your most important day.',
+    title: 'Weddings',
+    desc: 'Not a wedding package — a visual language built around two people. We design the entrance, the table, the light at golden hour, the farewell arch. Guests don\'t just attend. They remember.',
     image: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=800&q=80',
     stats: '200+ weddings designed',
   },
   {
     title: 'Corporate Galas',
-    desc: 'Elevate your brand with immersive corporate events. Annual dinners, award ceremonies, shareholder gatherings — produced with precision and designed for impact.',
+    desc: 'Your annual gala should feel like a statement, not a dinner. We translate brand identity into spatial design — from the arrival moment to the last lighting cue of the evening.',
     image: 'https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=800&q=80',
     stats: '85+ corporate clients',
   },
   {
     title: 'Brand Launches',
-    desc: 'Create unforgettable first impressions. Product reveals, pop-up experiences, press events — we transform brand stories into sensory spectacles.',
+    desc: 'The first impression of your product happens in a room. We design that room — the scent, the sound, the reveal sequence, the press photograph. Everything intentional.',
     image: 'https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80',
     stats: '60+ brand activations',
   },
   {
     title: 'Private Celebrations',
-    desc: 'Milestone birthdays, anniversaries, and exclusive gatherings. Intimate yet extraordinary — every private event is a reflection of its host.',
+    desc: 'A milestone deserves a backdrop that matches it. We design intimate celebrations with the same rigour as our largest productions — because the guest count never determines the standard.',
     image: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80',
     stats: '150+ private events',
   },
@@ -150,7 +150,7 @@ export default function Home() {
             className="flex items-center justify-center gap-4 mb-8"
           >
             <div className="w-16 h-px bg-[#C9A96E]" />
-            <p className="text-[#C9A96E] text-xs tracking-[0.5em] uppercase">Dubai&apos;s Premier Event Design Studio</p>
+            <p className="text-[#C9A96E] text-xs tracking-[0.5em] uppercase">Event Design · Dubai</p>
             <div className="w-16 h-px bg-[#C9A96E]" />
           </motion.div>
           <motion.h1
@@ -159,8 +159,9 @@ export default function Home() {
             transition={{ duration: 1, delay: 0.2 }}
             className="font-display text-5xl md:text-7xl lg:text-8xl text-[#FAF7F0] mb-6 leading-[1.05]"
           >
-            Where moments<br />
-            become <em className="text-[#C9A96E]">legacy</em>
+            We don&apos;t plan<br />
+            events. We <em className="text-[#C9A96E]">design</em><br />
+            them.
           </motion.h1>
           <motion.p
             initial={{ opacity: 0, y: 30 }}
@@ -168,7 +169,8 @@ export default function Home() {
             transition={{ duration: 0.8, delay: 0.4 }}
             className="text-[#9B9DAA] text-lg md:text-xl max-w-xl mx-auto mb-10 leading-relaxed"
           >
-            Luxury weddings, corporate galas, and brand experiences — designed with obsessive attention to detail and produced without compromise.
+            Floral architecture. Bespoke lighting narratives. Tables that make guests stop mid-conversation to look.
+            Every element considered — nothing left to chance.
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -177,10 +179,10 @@ export default function Home() {
             className="flex flex-wrap gap-4 justify-center"
           >
             <a href="#contact" className="bg-[#C9A96E] text-[#0C0F1A] px-10 py-4 font-semibold text-sm tracking-[0.15em] uppercase hover:bg-[#E0C185] transition-colors">
-              Start Your Vision
+              Begin Your Brief
             </a>
             <a href="#portfolio" className="border border-[#C9A96E]/40 text-[#C9A96E] px-10 py-4 font-semibold text-sm tracking-[0.15em] uppercase hover:border-[#C9A96E] transition-colors">
-              View Portfolio
+              See the Work
             </a>
           </motion.div>
         </motion.div>
@@ -220,17 +222,22 @@ export default function Home() {
             >
               <div className="flex items-center gap-4 mb-6">
                 <div className="w-8 h-px bg-[#C9A96E]" />
-                <p className="text-[#C9A96E] text-xs tracking-[0.4em] uppercase">Our Philosophy</p>
+                <p className="text-[#C9A96E] text-xs tracking-[0.4em] uppercase">The Studio</p>
               </div>
               <h2 className="font-display text-4xl md:text-5xl text-[#FAF7F0] mb-6 leading-tight">
-                Elegance is in<br />
-                the <em className="text-[#C9A96E]">details</em>
+                Most planners<br />
+                coordinate. <em className="text-[#C9A96E]">We art-direct.</em>
               </h2>
               <p className="text-[#9B9DAA] mb-5 leading-relaxed text-lg">
-                Founded in 2014 by creative director Layla Mansouri, Céleste Events has become synonymous with extraordinary experiences in the Gulf region. We don&apos;t follow trends — we set them.
+                Layla Mansouri founded Céleste in 2014 after working with the world&apos;s top floral architects
+                and set designers. She had one conviction: an event should feel like it was designed,
+                not organised.
               </p>
               <p className="text-[#9B9DAA] mb-8 leading-relaxed">
-                Our team of designers, architects, and producers work as one to transform spaces into stories. Every event is a bespoke creation — from the first sketch to the final guest departure. We collaborate with the world&apos;s finest florists, chefs, entertainers, and artisans to deliver moments that endure.
+                Today, our 45-person studio covers everything from spatial concept to day-of production.
+                We work with a curated network of florists, lighting designers, chefs, and fabricators
+                who share one standard: if a guest can&apos;t remember how a space made them feel,
+                we haven&apos;t done our job.
               </p>
               <div className="grid grid-cols-2 gap-6">
                 {[
@@ -282,11 +289,11 @@ export default function Home() {
           >
             <div className="flex items-center justify-center gap-4 mb-4">
               <div className="w-16 h-px bg-[#C9A96E]" />
-              <p className="text-[#C9A96E] text-xs tracking-[0.4em] uppercase">What We Create</p>
+              <p className="text-[#C9A96E] text-xs tracking-[0.4em] uppercase">The Canvas</p>
               <div className="w-16 h-px bg-[#C9A96E]" />
             </div>
             <h2 className="font-display text-4xl md:text-6xl text-[#FAF7F0]">
-              Our <em className="text-[#C9A96E]">Services</em>
+              Every occasion<br />is a <em className="text-[#C9A96E]">different brief.</em>
             </h2>
           </motion.div>
 
@@ -337,7 +344,7 @@ export default function Home() {
               <div className="w-16 h-px bg-[#C9A96E]" />
             </div>
             <h2 className="font-display text-4xl md:text-5xl text-[#FAF7F0]">
-              Our <em className="text-[#C9A96E]">Portfolio</em>
+              Rooms we have<br /><em className="text-[#C9A96E]">transformed.</em>
             </h2>
           </motion.div>
 
@@ -384,7 +391,7 @@ export default function Home() {
               <div className="w-16 h-px bg-[#C9A96E]" />
             </div>
             <h2 className="font-display text-4xl md:text-6xl text-[#FAF7F0]">
-              The <em className="text-[#C9A96E]">Process</em>
+              From brief<br />to <em className="text-[#C9A96E]">breathtaking.</em>
             </h2>
           </motion.div>
 
@@ -426,7 +433,7 @@ export default function Home() {
               <div className="w-16 h-px bg-[#C9A96E]" />
             </div>
             <h2 className="font-display text-4xl md:text-5xl text-[#FAF7F0]">
-              Words of <em className="text-[#C9A96E]">Trust</em>
+              They trusted us<br />with <em className="text-[#C9A96E]">the day that mattered.</em>
             </h2>
           </motion.div>
 
@@ -476,11 +483,12 @@ export default function Home() {
                 <p className="text-[#C9A96E] text-xs tracking-[0.4em] uppercase">Begin Your Journey</p>
               </div>
               <h2 className="font-display text-4xl md:text-5xl text-[#FAF7F0] mb-6 leading-tight">
-                Let&apos;s create<br />
-                something <em className="text-[#C9A96E]">extraordinary</em>
+                Tell us what<br />
+                you&apos;re <em className="text-[#C9A96E]">imagining.</em>
               </h2>
               <p className="text-[#9B9DAA] mb-10 leading-relaxed text-lg">
-                Every extraordinary event begins with a conversation. Tell us your vision, and we&apos;ll show you what&apos;s possible.
+                We take on a limited number of events each year. If you have a date and a vision —
+                even a half-formed one — let&apos;s talk. The best events start before anything is decided.
               </p>
               <div className="space-y-6">
                 {[
@@ -592,7 +600,7 @@ export default function Home() {
                   type="submit"
                   className="w-full bg-[#C9A96E] text-[#0C0F1A] py-4 font-bold text-sm tracking-[0.15em] uppercase hover:bg-[#E0C185] transition-colors"
                 >
-                  Request Consultation
+                  Send Your Brief
                 </button>
               </form>
             </motion.div>
