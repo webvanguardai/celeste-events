@@ -639,7 +639,7 @@ export default function Home() {
 
       {/* WhatsApp floating button */}
       <a
-        href="https://wa.me/97140000008?text=Hello%20C%C3%A9leste%20Events%2C%20I%20would%20like%20to%20discuss%20an%20upcoming%20event."
+        href="https://wa.me/971585324519text=Hello%20C%C3%A9leste%20Events%2C%20I%20would%20like%20to%20discuss%20an%20upcoming%20event."
         target="_blank"
         rel="noopener noreferrer"
         className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] flex items-center justify-center shadow-xl hover:bg-[#1EBE5D] transition-colors"
